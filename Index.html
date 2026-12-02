@@ -1,0 +1,76 @@
+<!-- MealMate - Weekly Meal Planner -->
+<!-- Your Name Here -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>MealMate - Weekly Meal Planner</title>
+
+        <!-- Link to external CSS file -->
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>MealMate</h1>
+            <p>Your Weekly Meal Planner</p>
+        </header>
+
+        <main>
+            <!-- Form to add a new meal -->
+            <section>
+                <h2>Plan a Meal</h2>
+
+                <label for="day">Choose a Day:</label>
+                <select id="day">
+                    <option value="Monday">Monday</option>
+                    <option value="Tuesday">Tuesday</option>
+                    <option value="Wednesday">Wednesday</option>
+                    <option value="Thursday">Thursday</option>
+                    <option value="Friday">Friday</option>
+                    <option value="Saturday">Saturday</option>
+                    <option value="Sunday">Sunday</option>
+                </select>
+
+                <label for="mealType">Meal Type:</label>
+                <select id="mealType">
+                    <option value="Breakfast">Breakfast</option>
+                    <option value="Lunch">Lunch</option>
+                    <option value="Dinner">Dinner</option>
+                </select>
+
+                <label for="mealName">What are you eating?</label>
+                <input
+                    type="text"
+                    id="mealName"
+                    placeholder="Enter meal name"
+                >
+
+                <button onclick="addMeal()">Add Meal</button>
+            </section>
+
+            <!-- Display the weekly meal plan -->
+            <section>
+                   <h2>Your Weekly Plan</h2>
+
+                    <p class="calendar-description">
+        Check off each meal as you make your way through the week!
+                    </p>
+
+                    <div id="meal-list">
+        <!-- Weekly calendar will appear here -->
+                    </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>MealMate - Making weekly meal planning easier!</p>
+        </footer>
+
+        <!-- Link to external JavaScript file -->
+        <script src="MealMate.js"></script>
+    </body>
+</html>

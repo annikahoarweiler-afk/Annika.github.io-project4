@@ -1,0 +1,232 @@
+/*
+MealMate - Weekly Meal Planner
+External CSS Stylesheet
+*/
+
+/* General page settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main background */
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 30px 20px;
+
+    background-color: #e8ede4;
+    background-image:
+        linear-gradient(rgba(232, 237, 228, 0.35),
+                        rgba(232, 237, 228, 0.35)),
+        url("background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Website heading */
+header {
+    text-align: center;
+    color: #405744;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: #657c68;
+}
+
+/* Main content layout */
+main {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* Floating content boxes */
+section {
+    background-color: rgba(255, 253, 247, 0.94);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+
+    box-shadow: 0 4px 15px rgba(47, 67, 49, 0.15);
+}
+
+/* Section headings */
+h2 {
+    font-family: Georgia, serif;
+    color: #526d55;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+/* Form labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    color: #536b56;
+    font-weight: bold;
+}
+
+/* Text inputs and dropdowns */
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c6d2c1;
+    border-radius: 7px;
+    background-color: #f8faf5;
+    font-size: 15px;
+    color: #405744;
+}
+
+/* Input focus effect */
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #829b81;
+    box-shadow: 0 0 5px rgba(130, 155, 129, 0.3);
+}
+
+/* Buttons */
+button {
+    background-color: #789078;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin-top: 20px;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #5d785f;
+}
+
+/* Individual meal entries */
+/* Weekly calendar layout */
+#meal-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Individual day cards */
+.day-card {
+    display: block;
+    background-color: #eef2e9;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #d5dfd0;
+    min-width: 0;
+}
+
+/* Day headings */
+.day-card h3 {
+    font-family: Georgia, serif;
+    color: #405744;
+    font-size: 18px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #c6d2c1;
+}
+
+/* Individual meals */
+.meal-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 0;
+    border-bottom: 1px solid #d5dfd0;
+}
+
+/* Meal text */
+.meal-item span {
+    flex: 1;
+    color: #405744;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* Completion checkbox */
+.meal-item input[type="checkbox"] {
+    width: auto;
+    accent-color: #71866c;
+    cursor: pointer;
+}
+
+/* Completed meals */
+.meal-item.completed span {
+    text-decoration: line-through;
+    opacity: 0.55;
+}
+
+/* Delete buttons inside calendar */
+.meal-item button {
+    background-color: #a77d73;
+    padding: 5px 8px;
+    margin: 0;
+    font-size: 11px;
+}
+
+/* Delete button hover */
+.meal-item button:hover {
+    background-color: #895f56;
+}
+
+/* Calendar description */
+.calendar-description {
+    color: #657c68;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Adjust calendar for smaller screens */
+@media (max-width: 550px) {
+    #meal-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Smaller delete buttons */
+#meal-list button {
+    background-color: #a77d73;
+    padding: 7px 12px;
+    margin: 0 0 0 10px;
+    font-size: 13px;
+}
+
+#meal-list button:hover {
+    background-color: #895f56;
+}
+
+section {
+    background-color: rgba(247, 244, 233, 0.95);
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(52, 75, 58, 0.18);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #526d55;
+    margin-top: 25px;
+    padding: 15px;
+    font-size: 13px;
+}
